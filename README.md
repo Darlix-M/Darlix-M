@@ -2,7 +2,7 @@
 Hey! I’m Matin — but most call me **Darlix**.  
 I’m a 20-year-old backend developer and server admin who loves performance, automation, and clean code.
 
-💻 **Software Dev & Server Admin @Ucraft**  
+💻 **Software Dev & Server Admin**  
 ⚙️ **Backend / Minecraft Developer**  
 🐧 **Linux & DevOps Enthusiast**  
 
